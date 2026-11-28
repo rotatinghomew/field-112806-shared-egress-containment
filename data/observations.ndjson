@@ -1,0 +1,3 @@
+{"id":"o1","low":22,"high":27,"proto":"tcp","onAddress":"198.51.100.8","onPort":4711,"remote":"203.0.113.7:443","flag":"rate"}
+{"id":"o2","low":27,"high":29,"proto":"tcp","onAddress":"198.51.100.8","onPort":4711,"remote":"203.0.113.8:443","flag":"policy"}
+{"id":"o3","low":26,"high":28,"proto":"udp","onAddress":"198.51.100.8","onPort":4711,"remote":"203.0.113.7:443","flag":"watch"}

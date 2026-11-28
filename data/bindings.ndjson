@@ -1,0 +1,4 @@
+{"id":"b1","endpoint":"desk-1","address":"192.0.2.10","access":"rack-a","since":0,"until":24}
+{"id":"b2","endpoint":"desk-2","address":"192.0.2.10","access":"rack-a","since":24,"until":47}
+{"id":"b3","endpoint":"desk-1","address":"192.0.2.44","access":"rack-b","since":24,"until":50}
+{"id":"b4","endpoint":"desk-3","address":"192.0.2.45","access":"rack-b","since":20,"until":60}

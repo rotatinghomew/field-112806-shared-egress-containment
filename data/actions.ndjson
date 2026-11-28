@@ -1,0 +1,6 @@
+{"id":"u1","at":28,"observation":"o1","kind":"narrow","access":null,"details":{"low":24,"high":26}}
+{"id":"u2","at":29,"observation":"o1","kind":"requested","access":"rack-a","details":{"endpoint":"desk-2","token":"change-a"}}
+{"id":"u3","at":30,"observation":"o2","kind":"requested","access":"rack-b","details":{"endpoint":"desk-1","token":"change-b"}}
+{"id":"u4","at":31,"observation":"o1","kind":"corrected","access":null,"details":{"low":22,"high":24,"supersedes":"u1"}}
+{"id":"u5","at":32,"observation":"o1","kind":"applied","access":"rack-a","details":{"endpoint":"desk-2","token":"change-a"}}
+{"id":"u6","at":33,"observation":"o2","kind":"applied","access":"rack-b","details":{"endpoint":"desk-1","token":"change-b"}}

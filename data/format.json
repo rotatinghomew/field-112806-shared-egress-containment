@@ -1,0 +1,66 @@
+{
+  "bindings": {
+    "fields": [
+      "id",
+      "endpoint",
+      "address",
+      "access",
+      "since",
+      "until"
+    ],
+    "references": []
+  },
+  "translations": {
+    "fields": [
+      "id",
+      "proto",
+      "onAddress",
+      "onPort",
+      "offAddress",
+      "offPort",
+      "remote",
+      "since",
+      "until"
+    ],
+    "references": []
+  },
+  "observations": {
+    "fields": [
+      "id",
+      "low",
+      "high",
+      "proto",
+      "onAddress",
+      "onPort",
+      "remote",
+      "flag"
+    ],
+    "references": []
+  },
+  "actions": {
+    "fields": [
+      "id",
+      "at",
+      "observation",
+      "kind",
+      "access",
+      "details"
+    ],
+    "references": [
+      [
+        "observation",
+        "observations",
+        false
+      ]
+    ]
+  },
+  "health": {
+    "fields": [
+      "id",
+      "endpoint",
+      "service",
+      "remote"
+    ],
+    "references": []
+  }
+}

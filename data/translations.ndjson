@@ -1,0 +1,4 @@
+{"id":"n1","proto":"tcp","onAddress":"198.51.100.8","onPort":4711,"offAddress":"192.0.2.10","offPort":3111,"remote":"203.0.113.7:443","since":0,"until":24}
+{"id":"n2","proto":"tcp","onAddress":"198.51.100.8","onPort":4711,"offAddress":"192.0.2.10","offPort":3222,"remote":"203.0.113.7:443","since":24,"until":40}
+{"id":"n3","proto":"tcp","onAddress":"198.51.100.8","onPort":4711,"offAddress":"192.0.2.44","offPort":3333,"remote":"203.0.113.8:443","since":23,"until":42}
+{"id":"n4","proto":"udp","onAddress":"198.51.100.8","onPort":4711,"offAddress":"192.0.2.45","offPort":4444,"remote":"203.0.113.7:443","since":18,"until":40}

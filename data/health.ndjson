@@ -1,0 +1,2 @@
+{"id":"h1","endpoint":"desk-1","service":"heartbeat","remote":"192.0.2.80:443"}
+{"id":"h2","endpoint":"desk-2","service":"heartbeat","remote":"192.0.2.80:443"}
